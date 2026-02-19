@@ -39,19 +39,7 @@ Aplicación Windows para exportación y consulta de datos de estudiantes INACAP.
 1. **Descargar archivo ejecutable**
    - Descarga `Herramienta-Consultas-Inacap.zip`
 
-2. **Configurar conexión a la base de datos**
-   - En la misma carpeta que el .exe, revisa que exista el archivo `.env`, si no, crea un documento de texto y llamalo exactamente `.env`.
-   - Si no existia el archivo .env, copia en el el siguiente contenido:
-   ```
-   DB_HOST=base-de-datos-inacap.cxeouo22gw7q.sa-east-1.rds.amazonaws.com
-   DB_USER=admin
-   DB_PASSWORD=tu_contraseña_aqui
-   DB_NAME=inacap_test
-   DB_PORT=3306
-   ```
-   - Reemplaza `tu_contraseña_aqui` con la contraseña proporcionada
-
-3. **Ejecutar la aplicación**
+2. **Ejecutar la aplicación**
    - Haz doble clic en `Herramienta-Consultas-Inacap.exe`
    - La interfaz se abrirá lista para usar
 
@@ -107,19 +95,6 @@ Aplicación Windows para exportación y consulta de datos de estudiantes INACAP.
 
 ## 🔐 SEGURIDAD Y CONFIGURACIÓN
 
-### Archivo .env
-El archivo `.env` contiene las credenciales de acceso a la base de datos:
-- **DB_HOST**: Servidor de base de datos (AWS RDS)
-- **DB_USER**: Usuario de acceso (`admin`)
-- **DB_PASSWORD**: Contraseña (proporcionada por administrador)
-- **DB_NAME**: Nombre de la base de datos (`inacap_test`)
-- **DB_PORT**: Puerto de conexión (3306)
-
-⚠️ **IMPORTANTE**: 
-- Nunca compartas el archivo `.env` ni la contraseña
-- Guarda este archivo en la misma carpeta que el ejecutable
-- Si olvidas la contraseña, contacta al administrador IT
-
 ### Permisos
 El usuario de acceso tiene permisos de:
 - ✅ Lectura de datos (SELECT)
@@ -133,8 +108,6 @@ El usuario de acceso tiene permisos de:
 
 | Problema | Solución |
 |----------|----------|
-| **"Error: archivo .env no encontrado"** | Verifica que el archivo `.env` esté en la misma carpeta que el .exe |
-| **"Error: No se puede conectar a la base de datos"** | Verifica que tienes conexión a Internet y que la contraseña en .env es correcta |
 | **"Error: Tabla no encontrada"** | Contacta al administrador IT - puede haber un problema con la base de datos |
 | **La aplicación se abre lentamente** | Normal en las conexiones a AWS RDS. Espera 10 segundos para la primera conexión |
 | **"Access denied for user 'admin'"** | La contraseña en .env es incorrecta. Solicita la contraseña al administrador |
